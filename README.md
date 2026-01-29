@@ -1,4 +1,4 @@
-🚀 Excited to share my latest project: AI-Powered Email Automation System!
+ #AI-Powered Email Automation System!
 
 Built a complete desktop application that helps businesses send personalized bulk emails efficiently and professionally.
 
